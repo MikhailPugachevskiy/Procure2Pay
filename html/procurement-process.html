@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Procurement process | Procure2Pay</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+</head>
+
+<body>
+    <header>
+        <a href="launchpad.html" aria-label="Procure2Pay, go to Launchpad">
+            <img src="../favicon.svg" alt="" width="32" height="32">
+            <span>Procure2Pay</span>
+            <small>SAP S/4HANA</small>
+        </a>
+        <form role="search" action="#">
+            <label for="search">Search apps</label>
+            <input id="search" type="search" placeholder="Search apps">
+        </form>
+        <button type="button" aria-label="Help">?</button>
+        <nav aria-label="Main">
+            <ul>
+                <li><a href="launchpad.html">Launchpad</a></li>
+                <li><a href="enterprise-structure.html">Enterprise structure</a></li>
+                <li><a href="master-data.html">Master data</a></li>
+                <li><a href="procurement-process.html" aria-current="page">Procurement process</a></li>
+                <li><a href="stock-vs-consumable.html">Stock vs. consumable</a></li>
+                <li><a href="self-service.html">Self-service requisition</a></li>
+                <li><a href="advanced.html">Advanced transactions</a></li>
+                <li><a href="mrp.html">Automated procurement</a></li>
+                <li><a href="reporting.html">Reporting</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Procurement process</h1>
+        <p>Scenario: the planning run finds that components for 50 PCs are missing. Purchasing has to get them.</p>
+        <ol>
+            <li>
+                <section aria-labelledby="requisition">
+                    <h2 id="requisition">Purchase requisition</h2>
+                    <p>An internal request that states material, quantity and date.</p>
+                </section>
+            </li>
+            <li>
+                <section aria-labelledby="order">
+                    <h2 id="order">Purchase order</h2>
+                    <p>The binding order to a supplier, with price and delivery date.</p>
+                </section>
+            </li>
+            <li>
+                <section aria-labelledby="receipt">
+                    <h2 id="receipt">Goods receipt</h2>
+                    <p>Records the delivery. Stock and accounting are updated.</p>
+                </section>
+            </li>
+            <li>
+                <section aria-labelledby="invoice">
+                    <h2 id="invoice">Invoice verification</h2>
+                    <p>The supplier invoice is checked against the order and the goods receipt, then paid.</p>
+                </section>
+            </li>
+        </ol>
+    </main>
+    <footer>
+        <p>Procure2Pay is an unofficial learning project and is not affiliated with SAP SE. All data is sample data.</p>
+    </footer>
+</body>
+
+</html>
