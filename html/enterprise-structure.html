@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Enterprise structure | Procure2Pay</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+</head>
+
+<body>
+    <header>
+        <a href="launchpad.html" aria-label="Procure2Pay, go to Launchpad">
+            <img src="../favicon.svg" alt="" width="32" height="32">
+            <span>Procure2Pay</span>
+            <small>SAP S/4HANA</small>
+        </a>
+        <form role="search" action="#">
+            <label for="search">Search apps</label>
+            <input id="search" type="search" placeholder="Search apps">
+        </form>
+        <button type="button" aria-label="Help">?</button>
+        <nav aria-label="Main">
+            <ul>
+                <li><a href="launchpad.html">Launchpad</a></li>
+                <li><a href="enterprise-structure.html" aria-current="page">Enterprise structure</a></li>
+                <li><a href="master-data.html">Master data</a></li>
+                <li><a href="procurement-process.html">Procurement process</a></li>
+                <li><a href="stock-vs-consumable.html">Stock vs. consumable</a></li>
+                <li><a href="self-service.html">Self-service requisition</a></li>
+                <li><a href="advanced.html">Advanced transactions</a></li>
+                <li><a href="mrp.html">Automated procurement</a></li>
+                <li><a href="reporting.html">Reporting</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Enterprise structure</h1>
+        <p>Procurement documents always belong to an organizational unit. These are the ones that matter for buying.</p>
+        <section aria-labelledby="units">
+            <h2 id="units">Organizational units</h2>
+            <dl>
+                <dt>Client</dt>
+                <dd>The highest level. Data of one client is separate from all others.</dd>
+                <dt>Company code</dt>
+                <dd>An independent legal entity with its own accounts.</dd>
+                <dt>Plant</dt>
+                <dd>A site that produces, stores or receives material.</dd>
+                <dt>Storage location</dt>
+                <dd>A place inside a plant where stock is kept.</dd>
+                <dt>Purchasing organization</dt>
+                <dd>Negotiates conditions with suppliers and is responsible for buying.</dd>
+                <dt>Purchasing group</dt>
+                <dd>The buyers who handle day-to-day purchasing.</dd>
+            </dl>
+        </section>
+        <section aria-labelledby="example">
+            <h2 id="example">Example in this project</h2>
+            <p>Sample values, made up for the PC manufacturer scenario.</p>
+            <table>
+                <caption>Sample organizational units</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Unit</th>
+                        <th scope="col">Sample value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Company code</th>
+                        <td>1000, Sample Hardware GmbH</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Plant</th>
+                        <td>1010, Bonn</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Storage location</th>
+                        <td>0001, Main warehouse</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Purchasing organization</th>
+                        <td>1000, Central purchasing</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Purchasing group</th>
+                        <td>001, Components</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer>
+        <p>Procure2Pay is an unofficial learning project and is not affiliated with SAP SE. All data is sample data.</p>
+    </footer>
+</body>
+
+</html>
