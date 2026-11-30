@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Master data | Procure2Pay</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+</head>
+
+<body>
+    <header>
+        <a href="launchpad.html" aria-label="Procure2Pay, go to Launchpad">
+            <img src="../favicon.svg" alt="" width="32" height="32">
+            <span>Procure2Pay</span>
+            <small>SAP S/4HANA</small>
+        </a>
+        <form role="search" action="#">
+            <label for="search">Search apps</label>
+            <input id="search" type="search" placeholder="Search apps">
+        </form>
+        <button type="button" aria-label="Help">?</button>
+        <nav aria-label="Main">
+            <ul>
+                <li><a href="launchpad.html">Launchpad</a></li>
+                <li><a href="enterprise-structure.html">Enterprise structure</a></li>
+                <li><a href="master-data.html" aria-current="page">Master data</a></li>
+                <li><a href="procurement-process.html">Procurement process</a></li>
+                <li><a href="stock-vs-consumable.html">Stock vs. consumable</a></li>
+                <li><a href="self-service.html">Self-service requisition</a></li>
+                <li><a href="advanced.html">Advanced transactions</a></li>
+                <li><a href="mrp.html">Automated procurement</a></li>
+                <li><a href="reporting.html">Reporting</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Master data</h1>
+        <p>Master data is stored once and reused in every document. A purchase order copies much of its content from
+            here.</p>
+        <section aria-labelledby="partner">
+            <h2 id="partner">Business partner</h2>
+            <p>Suppliers and customers are managed as business partners. When you create one, you choose a category, and
+                it cannot be changed later.</p>
+            <ul>
+                <li>Person, for example an employee or a private individual</li>
+                <li>Group, for example a community of heirs</li>
+                <li>Organization, for example a company or a department</li>
+            </ul>
+        </section>
+        <section aria-labelledby="material">
+            <h2 id="material">Material master</h2>
+            <p>Describes a product or component: unit of measure, short text, and the views for purchasing, planning and
+                accounting.</p>
+        </section>
+        <section aria-labelledby="inforecord">
+            <h2 id="inforecord">Purchasing info record</h2>
+            <p>Links one supplier to one material and stores the price and the delivery time.</p>
+        </section>
+        <section aria-labelledby="copy">
+            <h2 id="copy">What a purchase order takes from master data</h2>
+            <table>
+                <caption>Data source for each field</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Field</th>
+                        <th scope="col">Comes from</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Unit of measure, short text</th>
+                        <td>Material master</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Supplier address, payment terms</th>
+                        <td>Business partner</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Price, delivery time</th>
+                        <td>Purchasing info record</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer>
+        <p>Procure2Pay is an unofficial learning project and is not affiliated with SAP SE. All data is sample data.</p>
+    </footer>
+</body>
+
+</html>
