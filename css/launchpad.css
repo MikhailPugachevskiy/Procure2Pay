@@ -1,0 +1,56 @@
+/* Procure2Pay: tiles on the launchpad */
+
+main>section ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+main>section li a {
+    display: block;
+    height: 100%;
+    color: inherit;
+    text-decoration: none;
+}
+
+main>section article {
+    height: 100%;
+    padding: 1.1rem 1.25rem 1.25rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--teal);
+    border-radius: var(--radius);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, border-top-color 0.15s ease;
+}
+
+main>section a:hover article,
+main>section a:focus-visible article {
+    transform: translateY(-3px);
+    border-top-color: var(--amber);
+    box-shadow: 0 8px 18px rgba(15, 60, 66, 0.15);
+}
+
+main>section h3 {
+    margin: 0 0 0.35rem;
+    font-size: 1.1rem;
+    color: var(--teal);
+}
+
+main>section article p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    main>section article {
+        transition: none;
+    }
+
+    main>section a:hover article {
+        transform: none;
+    }
+}
