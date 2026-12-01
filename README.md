@@ -1,0 +1,24 @@
+# Procure2Pay
+
+**SAP S/4HANA procurement, rebuilt as a fullstack learning project.**
+
+Procure2Pay is an unofficial learning project, not affiliated with SAP SE. It recreates the idea of a launchpad with apps for procurement (requisition, order, goods receipt, invoice verification, master data). All data is sample data.
+
+## Status
+
+Frontend step 2 of 5: **HTML** and **CSS** done. Next: JavaScript, TypeScript, React. The backend follows afterwards.
+
+## Pages
+
+| Page | Topic |
+| --- | --- |
+| `launchpad.html` | Start page with app tiles |
+| `enterprise-structure.html` | Organizational units |
+| `master-data.html` | Business partner, material, info record |
+| `procurement-process.html` | Requisition to invoice verification |
+| `stock-vs-consumable.html`, `advanced.html` | Placeholders |
+| `self-service.html`, `mrp.html`, `reporting.html` | Short placeholders, content follows |
+
+## Run it
+
+Open `index.html` in a browser. No server and no installation needed.
