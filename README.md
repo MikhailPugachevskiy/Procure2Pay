@@ -6,7 +6,7 @@ Procure2Pay is an unofficial learning project, not affiliated with SAP SE. It re
 
 ## Status
 
-Frontend step 2 of 5: **HTML** and **CSS** done. Next: JavaScript, TypeScript, React. The backend follows afterwards.
+Frontend step 2 of 5: **HTML**, **CSS** and **JavaScript** done. Next: TypeScript, React. The backend follows afterwards.
 
 ## Pages
 
@@ -21,4 +21,4 @@ Frontend step 2 of 5: **HTML** and **CSS** done. Next: JavaScript, TypeScript, R
 
 ## Run it
 
-Open `index.html` in a browser. No server and no installation needed.
+Open `index.html` in a browser. Tip: press `/` to search, `F1` for help. No server and no installation needed.
