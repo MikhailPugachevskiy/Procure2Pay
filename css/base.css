@@ -305,3 +305,55 @@ footer {
         margin-bottom: 0.75rem;
     }
 }
+
+/* Added in step 3: elements that JavaScript shows or hides, help dialog */
+[hidden] {
+    display: none !important;
+}
+
+kbd {
+    padding: 0.1rem 0.45rem;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    background: var(--paper);
+    font: 0.85em var(--font-body);
+}
+
+dialog {
+    max-width: 30rem;
+    padding: 1.5rem 1.75rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--ink);
+}
+
+dialog::backdrop {
+    background: rgba(10, 30, 32, 0.55);
+}
+
+dialog h2 {
+    margin-top: 0;
+    color: var(--teal);
+}
+
+dialog ul {
+    padding-left: 1.25rem;
+}
+
+.dialog-close,
+.launchpad-tools button {
+    padding: 0.45rem 1rem;
+    border: 1px solid var(--teal);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--teal);
+    font: 600 0.9rem var(--font-body);
+    cursor: pointer;
+}
+
+.dialog-close:hover,
+.launchpad-tools button:hover {
+    background: var(--teal);
+    color: #fff;
+}
