@@ -1,5 +1,7 @@
 # Schritt 3: JavaScript
 
+> Hinweis: Seit Schritt 4 liegt derselbe Code als TypeScript in `ts/` (siehe [docs/ts](../ts/00-grundlagen.md)). Der Ordner `js/` entfällt. Diese Seite erklärt die Logik, die unverändert geblieben ist.
+
 Drei Dateien in `js/`. Sie ergänzen das HTML, ohne es umzubauen: Die Elemente (Suchfeld, Hilfe-Button, Kacheln) gab es schon, JavaScript macht sie lebendig.
 
 | Datei | Eingebunden in | Aufgabe |
