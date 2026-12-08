@@ -6,7 +6,7 @@ Procure2Pay is an unofficial learning project, not affiliated with SAP SE. It re
 
 ## Status
 
-Frontend step 2 of 5: **HTML**, **CSS** and **JavaScript** done. Next: TypeScript, React. The backend follows afterwards.
+Frontend step 2 of 5: **HTML**, **CSS**, **JavaScript** and **TypeScript** done. Next: React. The backend follows afterwards.
 
 ## Pages
 
@@ -22,3 +22,7 @@ Frontend step 2 of 5: **HTML**, **CSS** and **JavaScript** done. Next: TypeScrip
 ## Run it
 
 Open `index.html` in a browser. Tip: press `/` to search, `F1` for help. No server and no installation needed.
+
+## TypeScript
+
+Source files are in `ts/*.ts`. The compiled `ts/*.js` files are committed, so the pages run without a build. To compile after changes: `npx tsc` in the project folder.
