@@ -7,8 +7,10 @@
     <title>Automated procurement | Procure2Pay</title>
     <link rel="icon" href="../favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/apps.css">
     <script src="../ts/help.js" defer></script>
     <script src="../ts/search-redirect.js" defer></script>
+    <script src="../ts/mrp-app.js" defer></script>
 </head>
 
 <body>
@@ -40,7 +42,14 @@
     <main>
         <h1>Automated procurement</h1>
         <p>Material requirements planning finds shortages and creates requisition proposals.</p>
-        <p>This page is a placeholder. Content follows with the learning notes for this unit.</p>
+        <section aria-labelledby="try-mrp">
+            <h2 id="try-mrp">Try it: run a planning run</h2>
+            <p>The planning run compares demand with stock and open orders. If something is missing, it creates a
+                purchase requisition.</p>
+            <div id="p2p-mrp-app">
+                <p>The interactive demo needs JavaScript.</p>
+            </div>
+        </section>
     </main>
     <footer>
         <p>Procure2Pay is an unofficial learning project and is not affiliated with SAP SE. All data is sample data.</p>
