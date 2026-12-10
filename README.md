@@ -26,3 +26,7 @@ Open `index.html` in a browser. Tip: press `/` to search, `F1` for help. No serv
 ## TypeScript
 
 Source files are in `ts/*.ts`. The compiled `ts/*.js` files are committed, so the pages run without a build. To compile after changes: `npx tsc` in the project folder.
+
+## React
+
+The interactive apps (purchase order demo, planning run) are in `react/src`. The bundles in `ts/order-app.js` and `ts/mrp-app.js` are committed. To rebuild after changes: `cd react`, `npm install` (once), `npm run build`.
