@@ -1,0 +1,105 @@
+/* Procure2Pay: React apps (order demo, planning run) */
+
+.app {
+    margin-top: 1rem;
+}
+
+.app-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+    gap: 1rem;
+    padding: 1.25rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--teal);
+    border-radius: var(--radius);
+}
+
+.app-form label {
+    display: grid;
+    gap: 0.3rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.app-form select,
+.app-form input {
+    padding: 0.5rem 0.65rem;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--paper);
+    color: var(--ink);
+    font: 1rem var(--font-body);
+}
+
+.app-preview {
+    grid-column: 1 / -1;
+    margin: 0;
+    color: var(--muted);
+}
+
+.app button {
+    justify-self: start;
+    padding: 0.5rem 1.1rem;
+    border: 1px solid var(--teal);
+    border-radius: 999px;
+    background: var(--teal);
+    color: #fff;
+    font: 600 0.9rem var(--font-body);
+    cursor: pointer;
+}
+
+.app button:hover:not(:disabled) {
+    background: var(--teal-dark);
+}
+
+.app button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+td button {
+    background: transparent;
+    color: var(--teal);
+    padding: 0.25rem 0.8rem;
+}
+
+td button:hover:not(:disabled) {
+    background: var(--teal);
+    color: #fff;
+}
+
+.app-message {
+    min-height: 1.6rem;
+    margin: 0.75rem 0;
+    font-weight: 600;
+    color: var(--teal);
+}
+
+.app table {
+    margin-top: 0.5rem;
+}
+
+.badge {
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    background: var(--line);
+    color: var(--ink);
+}
+
+.badge-ordered {
+    background: #f5e3b8;
+    color: #5a3d00;
+}
+
+.badge-received {
+    background: #cfe6e8;
+    color: #0a4046;
+}
+
+.badge-invoiced {
+    background: #cfe8d2;
+    color: #1d4a24;
+}
