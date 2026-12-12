@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type FormEvent } from "react";
 import { infoRecords, materials, orderNetValue, orders as sampleOrders, suppliers } from "../../ts/sample-data";
 import type { OrderStatus, PurchaseOrder } from "../../ts/types";
 
@@ -32,7 +32,7 @@ export function OrderApp() {
     const supplierName = (id: string) => suppliers.find((s) => s.id === id)?.name ?? id;
     const materialName = (id: string) => materials.find((m) => m.id === id)?.description ?? id;
 
-    function createOrder(event: React.FormEvent) {
+    function createOrder(event: FormEvent) {
         event.preventDefault();
         if (!offer || quantity < 1) return;
         const id = String(4500000001 + orders.length);
