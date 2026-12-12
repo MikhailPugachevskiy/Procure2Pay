@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type ChangeEvent } from "react";
 import { materials, requisitions as sampleRequisitions } from "../../ts/sample-data";
 import type { PurchaseRequisition } from "../../ts/types";
 
