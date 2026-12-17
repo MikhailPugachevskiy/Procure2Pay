@@ -9,5 +9,6 @@ Zu jedem Schritt gibt es hier eine Erklärung auf Deutsch: was gebaut wurde, wel
 | 3 | JavaScript | [00-grundlagen-js.md](00-grundlagen-js.md) |
 | 4 | TypeScript | [00-grundlagen-ts.md](00-grundlagen-ts.md) |
 | 5 | React | [00-grundlagen-react.md](00-grundlagen-react.md |
+| 6 | Backend (Express) | [00-grundlagen-backend.md](00-grundlagen-backend.md) |
 
 Hinweis: Procure2Pay ist ein inoffizielles Lernprojekt und steht in keiner Verbindung zu SAP SE.
