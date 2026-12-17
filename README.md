@@ -6,7 +6,8 @@ Procure2Pay is an unofficial learning project, not affiliated with SAP SE. It re
 
 ## Status
 
-Frontend step 2 of 5: **HTML**, **CSS**, **JavaScript** and **TypeScript** done. Next: React. The backend follows afterwards.
+- Frontend: **HTML**, **CSS**, **JavaScript**, **TypeScript** and **React** are done.
+- Backend: step 1 is done, an **Express** API with the sample data in memory. Next: MongoDB, then connecting the frontend to the API.
 
 ## Pages
 
@@ -21,7 +22,9 @@ Frontend step 2 of 5: **HTML**, **CSS**, **JavaScript** and **TypeScript** done.
 
 ## Run it
 
-Open `index.html` in a browser. Tip: press `/` to search, `F1` for help. No server and no installation needed.
+**Frontend only:** open `index.html` in a browser. No server and no installation needed. Tip: press `/` to search, `F1` for help.
+
+**With the backend:** see the Backend section below. The server also serves the pages at `http://localhost:3000`.
 
 ## TypeScript
 
@@ -30,3 +33,26 @@ Source files are in `ts/*.ts`. The compiled `ts/*.js` files are committed, so th
 ## React
 
 The interactive apps (purchase order demo, planning run) are in `react/src`. The bundles in `ts/order-app.js` and `ts/mrp-app.js` are committed. To rebuild after changes: `cd react`, `npm install` (once), `npm run build`.
+
+## Backend
+
+An Express API written in TypeScript, in `backend/`. For now the data lives in the server's memory and is reset on every restart.
+
+```
+cd backend
+npm install
+npm start
+```
+
+Then open `http://localhost:3000`. Useful routes:
+
+| Route | Meaning |
+| --- | --- |
+| `GET /api/health` | Server check |
+| `GET /api/suppliers`, `/api/materials`, `/api/info-records` | Master data |
+| `GET /api/orders`, `GET /api/orders/:id` | Read purchase orders |
+| `POST /api/orders` | Create a purchase order |
+| `POST /api/orders/:id/advance` | Goods receipt, then invoice verification |
+| `GET /api/requisitions`, `POST /api/requisitions` | Purchase requisitions |
+
+`npm run dev` restarts the server on every change, `npm test` runs the API tests, `npm run typecheck` checks the types.
